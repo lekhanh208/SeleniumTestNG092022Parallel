@@ -1,0 +1,88 @@
+[INFO] 05-05-2023 01:16:36 [main] LogUtils - Loaded all properties file.
+[INFO] 05-05-2023 01:16:42 [main] LogUtils - Loaded all properties file.
+[INFO] 05-05-2023 01:16:42 [main] LogUtils - Running test case LoginTestFromDataProviderExcelCustomRow
+[INFO] 05-05-2023 01:16:43 [main] LogUtils - Open URL: https://crm.anhtester.com/admin/authentication
+[INFO] 05-05-2023 01:16:43 [main] LogUtils - Get text of element: By.xpath: //h1
+[INFO] 05-05-2023 01:16:43 [main] LogUtils - ==> Text: Login
+[INFO] 05-05-2023 01:16:43 [main] LogUtils - Set text admin@example.com on element
+[INFO] 05-05-2023 01:16:43 [main] LogUtils - Set text 123456 on element
+[INFO] 05-05-2023 01:16:46 [main] LogUtils - Click on element By.xpath: //button
+[INFO] 05-05-2023 01:16:56 [main] LogUtils - Test case LoginTestFromDataProviderExcelCustomRow is passed
+[INFO] 05-05-2023 01:17:04 [main] LogUtils - Loaded all properties file.
+[INFO] 05-05-2023 01:17:04 [main] LogUtils - Running test case LoginTestFromDataProviderExcelCustomRow
+[INFO] 05-05-2023 01:17:05 [main] LogUtils - Open URL: https://crm.anhtester.com/admin/authentication
+[INFO] 05-05-2023 01:17:05 [main] LogUtils - Get text of element: By.xpath: //h1
+[INFO] 05-05-2023 01:17:05 [main] LogUtils - ==> Text: Login
+[INFO] 05-05-2023 01:17:05 [main] LogUtils - Set text admin5@example.com on element
+[INFO] 05-05-2023 01:17:05 [main] LogUtils - Set text 123456 on element
+[INFO] 05-05-2023 01:17:07 [main] LogUtils - Click on element By.xpath: //button
+[ERROR] 05-05-2023 01:17:07 [main] LogUtils - Test case LoginTestFromDataProviderExcelCustomRow is failed
+[ERROR] 05-05-2023 01:17:07 [main] LogUtils - java.lang.AssertionError: Login không thành công expected [true] but found [false]
+[INFO] 06-09-2025 00:52:50 [main] LogUtils - Loaded all properties file.
+[INFO] 06-09-2025 00:52:58 [main] LogUtils - Loaded all properties file.
+[INFO] 06-09-2025 00:52:58 [main] LogUtils - Running test case LoginTestFromDataProviderExcel
+[INFO] 06-09-2025 00:53:23 [main] LogUtils - Open URL: https://crm.anhtester.com/admin/authentication
+[INFO] 06-09-2025 00:53:23 [main] LogUtils - Get text of element: By.xpath: //h1
+[INFO] 06-09-2025 00:53:23 [main] LogUtils - ==> Text: Login
+[INFO] 06-09-2025 00:53:23 [main] LogUtils - Set text admin@example.com on element
+[INFO] 06-09-2025 00:53:23 [main] LogUtils - Set text 123456 on element
+[INFO] 06-09-2025 00:53:35 [main] LogUtils - Click on element By.xpath: //button
+[INFO] 06-09-2025 00:53:45 [main] LogUtils - Test case LoginTestFromDataProviderExcel is passed
+[INFO] 06-09-2025 00:53:57 [main] LogUtils - Loaded all properties file.
+[INFO] 06-09-2025 00:53:57 [main] LogUtils - Running test case LoginTestFromDataProviderExcel
+[INFO] 06-09-2025 00:54:13 [main] LogUtils - Open URL: https://crm.anhtester.com/admin/authentication
+[INFO] 06-09-2025 00:54:13 [main] LogUtils - Get text of element: By.xpath: //h1
+[INFO] 06-09-2025 00:54:13 [main] LogUtils - ==> Text: Login
+[INFO] 06-09-2025 00:54:13 [main] LogUtils - Set text admin123@example.com on element
+[INFO] 06-09-2025 00:54:13 [main] LogUtils - Set text 123456 on element
+[INFO] 06-09-2025 00:54:15 [main] LogUtils - Click on element By.xpath: //button
+[ERROR] 06-09-2025 00:54:15 [main] LogUtils - Test case LoginTestFromDataProviderExcel is failed
+[ERROR] 06-09-2025 00:54:15 [main] LogUtils - java.lang.AssertionError: Login không thành công expected [true] but found [false]
+[INFO] 06-09-2025 00:54:25 [main] LogUtils - Loaded all properties file.
+[INFO] 06-09-2025 00:54:25 [main] LogUtils - Running test case LoginTestFromDataProviderExcel
+[INFO] 06-09-2025 00:54:49 [main] LogUtils - Open URL: https://crm.anhtester.com/admin/authentication
+[INFO] 06-09-2025 00:54:49 [main] LogUtils - Get text of element: By.xpath: //h1
+[INFO] 06-09-2025 00:54:49 [main] LogUtils - ==> Text: Login
+[INFO] 06-09-2025 00:54:49 [main] LogUtils - Set text admin@example.com on element
+[INFO] 06-09-2025 00:54:50 [main] LogUtils - Set text 123456 on element
+[INFO] 06-09-2025 00:54:51 [main] LogUtils - Click on element By.xpath: //button
+[INFO] 06-09-2025 00:55:01 [main] LogUtils - Test case LoginTestFromDataProviderExcel is passed
+[INFO] 06-09-2025 00:55:08 [main] LogUtils - Loaded all properties file.
+[INFO] 06-09-2025 00:55:08 [main] LogUtils - Running test case LoginTestFromDataProviderExcel
+[INFO] 06-09-2025 00:55:12 [main] LogUtils - Open URL: https://crm.anhtester.com/admin/authentication
+[INFO] 06-09-2025 00:55:12 [main] LogUtils - Get text of element: By.xpath: //h1
+[INFO] 06-09-2025 00:55:12 [main] LogUtils - ==> Text: Login
+[INFO] 06-09-2025 00:55:12 [main] LogUtils - Set text admin@example.com on element
+[INFO] 06-09-2025 00:55:12 [main] LogUtils - Set text 123456 on element
+[INFO] 06-09-2025 00:55:14 [main] LogUtils - Click on element By.xpath: //button
+[INFO] 06-09-2025 00:55:24 [main] LogUtils - Test case LoginTestFromDataProviderExcel is passed
+[INFO] 06-09-2025 00:55:32 [main] LogUtils - Loaded all properties file.
+[INFO] 06-09-2025 00:55:32 [main] LogUtils - Running test case LoginTestFromDataProviderExcel
+[INFO] 06-09-2025 00:55:35 [main] LogUtils - Open URL: https://crm.anhtester.com/admin/authentication
+[INFO] 06-09-2025 00:55:35 [main] LogUtils - Get text of element: By.xpath: //h1
+[INFO] 06-09-2025 00:55:35 [main] LogUtils - ==> Text: Login
+[INFO] 06-09-2025 00:55:35 [main] LogUtils - Set text admin5@example.com on element
+[INFO] 06-09-2025 00:55:35 [main] LogUtils - Set text 123456 on element
+[INFO] 06-09-2025 00:55:37 [main] LogUtils - Click on element By.xpath: //button
+[ERROR] 06-09-2025 00:55:37 [main] LogUtils - Test case LoginTestFromDataProviderExcel is failed
+[ERROR] 06-09-2025 00:55:37 [main] LogUtils - java.lang.AssertionError: Login không thành công expected [true] but found [false]
+[INFO] 06-09-2025 00:55:43 [main] LogUtils - Loaded all properties file.
+[INFO] 06-09-2025 00:55:43 [main] LogUtils - Running test case LoginTestFromDataProviderExcel
+[INFO] 06-09-2025 00:55:52 [main] LogUtils - Open URL: https://crm.anhtester.com/admin/authentication
+[INFO] 06-09-2025 00:55:52 [main] LogUtils - Get text of element: By.xpath: //h1
+[INFO] 06-09-2025 00:55:52 [main] LogUtils - ==> Text: Login
+[INFO] 06-09-2025 00:55:52 [main] LogUtils - Set text admin123@example.com on element
+[INFO] 06-09-2025 00:55:52 [main] LogUtils - Set text 123456 on element
+[INFO] 06-09-2025 00:55:53 [main] LogUtils - Click on element By.xpath: //button
+[ERROR] 06-09-2025 00:55:54 [main] LogUtils - Test case LoginTestFromDataProviderExcel is failed
+[ERROR] 06-09-2025 00:55:54 [main] LogUtils - java.lang.AssertionError: Login không thành công expected [true] but found [false]
+[INFO] 09-09-2025 00:36:19 [main] LogUtils - Loaded all properties file.
+[INFO] 09-09-2025 00:36:27 [main] LogUtils - Loaded all properties file.
+[INFO] 09-09-2025 00:36:27 [main] LogUtils - Running test case LoginTest2
+[INFO] 09-09-2025 00:36:53 [main] LogUtils - Open URL: https://crm.anhtester.com/admin/authentication
+[INFO] 09-09-2025 00:36:53 [main] LogUtils - Get text of element: By.xpath: //h1
+[INFO] 09-09-2025 00:36:53 [main] LogUtils - ==> Text: Login
+[INFO] 09-09-2025 00:36:53 [main] LogUtils - Set text admin@example.com on element
+[INFO] 09-09-2025 00:36:53 [main] LogUtils - Set text 123456 on element
+[INFO] 09-09-2025 00:37:04 [main] LogUtils - Click on element By.xpath: //button
+[INFO] 09-09-2025 00:37:14 [main] LogUtils - Test case LoginTest2 is passed

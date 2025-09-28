@@ -1,0 +1,1 @@
+{"uuid":"13410d1e-f668-4545-b2f0-4f716703f183","name":"anhtester.com.testcases.LoginTest","children":["05196fbd-9181-4333-ba5c-57aca349b21c"],"befores":[{"name":"setupClass","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1683222729433,"stop":1683222729604}],"afters":[],"start":1683222729375,"stop":1683222742544}

@@ -1,0 +1,1 @@
+{"uuid":"ca58ef91-1ff9-40d4-9ffa-69d1e3f6dacc","name":"SeleniumTestNG092022Parallel","children":["7c172052-344d-40a6-a45d-21f1f15b4ab5"],"befores":[],"afters":[{"name":"tearDownClass","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1683222407805,"stop":1683222407992}],"start":1683222392458,"stop":1683222407992}
